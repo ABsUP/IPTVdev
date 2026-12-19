@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:20:40.029Z",
+  "generatedAt": "2026-12-19T19:29:21.570Z",
   "overallStatus": "operational",
   "uptimePercent": 100,
   "endpoints": [
@@ -9,7 +9,7 @@
       "url": "https://admshub.github.io/IPTV/",
       "status": "up",
       "httpCode": 200,
-      "latencyMs": 98
+      "latencyMs": 183
     },
     {
       "id": "gh_web",
@@ -17,7 +17,7 @@
       "url": "https://admshub.github.io/IPTV/WEB/",
       "status": "up",
       "httpCode": 200,
-      "latencyMs": 71
+      "latencyMs": 205
     },
     {
       "id": "gh_apps",
@@ -25,7 +25,7 @@
       "url": "https://admshub.github.io/IPTV/APPs/",
       "status": "up",
       "httpCode": 200,
-      "latencyMs": 75
+      "latencyMs": 134
     },
     {
       "id": "gh_roadmap",
@@ -33,7 +33,7 @@
       "url": "https://admshub.github.io/IPTV/RoadMap/",
       "status": "up",
       "httpCode": 200,
-      "latencyMs": 52
+      "latencyMs": 140
     },
     {
       "id": "gh_status",
@@ -41,15 +41,15 @@
       "url": "https://admshub.github.io/IPTV/Status/",
       "status": "up",
       "httpCode": 200,
-      "latencyMs": 43
+      "latencyMs": 140
     },
     {
       "id": "fb_home",
       "name": "Firebase Hosting (livefyiptv.web.app)",
       "url": "https://livefyiptv.web.app/",
       "status": "up",
-      "httpCode": 404,
-      "latencyMs": 98
+      "httpCode": 200,
+      "latencyMs": 175
     },
     {
       "id": "gh_api",
@@ -57,7 +57,7 @@
       "url": "https://api.github.com/repos/ADMsHUB/IPTV/releases?per_page=1",
       "status": "up",
       "httpCode": 200,
-      "latencyMs": 185
+      "latencyMs": 325
     },
     {
       "id": "hls_proxy",
@@ -65,7 +65,7 @@
       "url": "https://white-meadow-5b0f.sksuruj345.workers.dev/",
       "status": "up",
       "httpCode": 400,
-      "latencyMs": 72
+      "latencyMs": 171
     }
   ],
   "github": {
@@ -81,28 +81,28 @@
     }
   },
   "analytics": {
-    "syncedAt": "2026-12-19T15:20:40.029Z",
+    "syncedAt": "2026-12-19T19:29:21.569Z",
     "syncedBy": "@ABsUP",
     "traffic": {
-      "pageViews": 397,
-      "uniqueSessions": 250,
-      "engagedSessions": 126,
-      "streamPlays": 3851,
+      "pageViews": 447,
+      "uniqueSessions": 277,
+      "engagedSessions": 142,
+      "streamPlays": 3856,
       "downloads": 0,
-      "signIns": 6,
-      "totalEvents": 4320,
-      "pageHome": 202,
-      "pageWeb": 56,
-      "pageApps": 13,
-      "pageVersions": 13,
-      "pageRoadmap": 7,
-      "pageStatus": 101,
-      "pageLegal": 5
+      "signIns": 9,
+      "totalEvents": 4379,
+      "pageHome": 227,
+      "pageWeb": 61,
+      "pageApps": 25,
+      "pageVersions": 14,
+      "pageRoadmap": 9,
+      "pageStatus": 103,
+      "pageLegal": 8
     },
     "recentBuckets": [
       {
-        "bucketKey": "b_202612191425",
-        "bucketIso": "2026-12-19T14:25:00.000Z",
+        "bucketKey": "b_202612191830",
+        "bucketIso": "2026-12-19T18:30:00.000Z",
         "totalEvents": 0,
         "pageViews": 0,
         "streamPlays": 0,
@@ -111,78 +111,28 @@
         "activeSessions": 0
       },
       {
-        "bucketKey": "b_202612191430",
-        "bucketIso": "2026-12-19T14:30:00.000Z",
-        "totalEvents": 0,
-        "pageViews": 0,
+        "bucketKey": "b_202612191835",
+        "bucketIso": "2026-12-19T18:35:00.000Z",
+        "totalEvents": 2,
+        "pageViews": 2,
         "streamPlays": 0,
         "downloads": 0,
         "signIns": 0,
-        "activeSessions": 0
+        "activeSessions": 2
       },
       {
-        "bucketKey": "b_202612191435",
-        "bucketIso": "2026-12-19T14:35:00.000Z",
-        "totalEvents": 0,
-        "pageViews": 0,
-        "streamPlays": 0,
-        "downloads": 0,
-        "signIns": 0,
-        "activeSessions": 0
-      },
-      {
-        "bucketKey": "b_202612191440",
-        "bucketIso": "2026-12-19T14:40:00.000Z",
-        "totalEvents": 0,
-        "pageViews": 0,
-        "streamPlays": 0,
-        "downloads": 0,
-        "signIns": 0,
-        "activeSessions": 0
-      },
-      {
-        "bucketKey": "b_202612191445",
-        "bucketIso": "2026-12-19T14:45:00.000Z",
-        "totalEvents": 0,
-        "pageViews": 0,
-        "streamPlays": 0,
-        "downloads": 0,
-        "signIns": 0,
-        "activeSessions": 0
-      },
-      {
-        "bucketKey": "b_202612191450",
-        "bucketIso": "2026-12-19T14:50:00.000Z",
-        "totalEvents": 0,
-        "pageViews": 0,
-        "streamPlays": 0,
-        "downloads": 0,
-        "signIns": 0,
-        "activeSessions": 0
-      },
-      {
-        "bucketKey": "b_202612191455",
-        "bucketIso": "2026-12-19T14:55:00.000Z",
-        "totalEvents": 0,
-        "pageViews": 0,
-        "streamPlays": 0,
-        "downloads": 0,
-        "signIns": 0,
-        "activeSessions": 0
-      },
-      {
-        "bucketKey": "b_202612191500",
-        "bucketIso": "2026-12-19T15:00:00.000Z",
-        "totalEvents": 6,
-        "pageViews": 4,
+        "bucketKey": "b_202612191840",
+        "bucketIso": "2026-12-19T18:40:00.000Z",
+        "totalEvents": 4,
+        "pageViews": 2,
         "streamPlays": 1,
         "downloads": 0,
         "signIns": 1,
-        "activeSessions": 4
+        "activeSessions": 1
       },
       {
-        "bucketKey": "b_202612191505",
-        "bucketIso": "2026-12-19T15:05:00.000Z",
+        "bucketKey": "b_202612191845",
+        "bucketIso": "2026-12-19T18:45:00.000Z",
         "totalEvents": 0,
         "pageViews": 0,
         "streamPlays": 0,
@@ -191,8 +141,28 @@
         "activeSessions": 0
       },
       {
-        "bucketKey": "b_202612191510",
-        "bucketIso": "2026-12-19T15:10:00.000Z",
+        "bucketKey": "b_202612191850",
+        "bucketIso": "2026-12-19T18:50:00.000Z",
+        "totalEvents": 2,
+        "pageViews": 2,
+        "streamPlays": 0,
+        "downloads": 0,
+        "signIns": 0,
+        "activeSessions": 2
+      },
+      {
+        "bucketKey": "b_202612191855",
+        "bucketIso": "2026-12-19T18:55:00.000Z",
+        "totalEvents": 5,
+        "pageViews": 3,
+        "streamPlays": 1,
+        "downloads": 0,
+        "signIns": 1,
+        "activeSessions": 3
+      },
+      {
+        "bucketKey": "b_202612191900",
+        "bucketIso": "2026-12-19T19:00:00.000Z",
         "totalEvents": 0,
         "pageViews": 0,
         "streamPlays": 0,
@@ -201,8 +171,8 @@
         "activeSessions": 0
       },
       {
-        "bucketKey": "b_202612191515",
-        "bucketIso": "2026-12-19T15:15:00.000Z",
+        "bucketKey": "b_202612191905",
+        "bucketIso": "2026-12-19T19:05:00.000Z",
         "totalEvents": 0,
         "pageViews": 0,
         "streamPlays": 0,
@@ -211,8 +181,38 @@
         "activeSessions": 0
       },
       {
-        "bucketKey": "b_202612191520",
-        "bucketIso": "2026-12-19T15:20:00.000Z",
+        "bucketKey": "b_202612191910",
+        "bucketIso": "2026-12-19T19:10:00.000Z",
+        "totalEvents": 0,
+        "pageViews": 0,
+        "streamPlays": 0,
+        "downloads": 0,
+        "signIns": 0,
+        "activeSessions": 0
+      },
+      {
+        "bucketKey": "b_202612191915",
+        "bucketIso": "2026-12-19T19:15:00.000Z",
+        "totalEvents": 0,
+        "pageViews": 0,
+        "streamPlays": 0,
+        "downloads": 0,
+        "signIns": 0,
+        "activeSessions": 0
+      },
+      {
+        "bucketKey": "b_202612191920",
+        "bucketIso": "2026-12-19T19:20:00.000Z",
+        "totalEvents": 0,
+        "pageViews": 0,
+        "streamPlays": 0,
+        "downloads": 0,
+        "signIns": 0,
+        "activeSessions": 0
+      },
+      {
+        "bucketKey": "b_202612191925",
+        "bucketIso": "2026-12-19T19:25:00.000Z",
         "totalEvents": 0,
         "pageViews": 0,
         "streamPlays": 0,
@@ -635,17 +635,28 @@
         "downloads": 0,
         "signIns": 1,
         "activeSessions": 4
+      },
+      {
+        "hourIso": "2026-12-19T18:00:00.000Z",
+        "totalEvents": 13,
+        "pageViews": 9,
+        "streamPlays": 2,
+        "downloads": 0,
+        "signIns": 2,
+        "activeSessions": 3
+      },
+      {
+        "hourIso": "2026-12-19T19:00:00.000Z",
+        "totalEvents": 0,
+        "pageViews": 0,
+        "streamPlays": 0,
+        "downloads": 0,
+        "signIns": 0,
+        "activeSessions": 0
       }
     ]
   },
   "history": [
-    {
-      "timestamp": "2026-12-01T20:25:19.624Z",
-      "status": "up",
-      "avgLatencyMs": 137,
-      "upCount": 8,
-      "totalCount": 8
-    },
     {
       "timestamp": "2026-12-01T20:44:32.406Z",
       "status": "up",
@@ -1266,6 +1277,13 @@
       "timestamp": "2026-12-19T15:20:40.029Z",
       "status": "up",
       "avgLatencyMs": 87,
+      "upCount": 8,
+      "totalCount": 8
+    },
+    {
+      "timestamp": "2026-12-19T19:29:21.570Z",
+      "status": "up",
+      "avgLatencyMs": 184,
       "upCount": 8,
       "totalCount": 8
     }
