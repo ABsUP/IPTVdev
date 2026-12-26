@@ -4,5 +4,5 @@
 - **Repository:** [ABsUP/IPTVdev](https://github.com/ABsUP/IPTVdev)
 - **Upstream Origin:** [ADMsHUB/IPTV](https://github.com/ADMsHUB/IPTV)
 - **Default Branch:** `AB`
-- **Last Attributed Commit:** `f9c4c94df93b9ae04da514c9621ba1ef7411fa5c`
+- **Last Attributed Commit:** `bf6473b0dbd4e4419fa0dd56da2c9938815ae855`
 - **Community Channel:** [💻𝗔𝗕𝘀⚡𝗪𝗘𝗕🛡️](https://t.me/s/ABWEBS)
